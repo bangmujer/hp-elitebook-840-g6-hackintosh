@@ -32,14 +32,20 @@ Maintained by **MJR** ([@bangmujer](https://github.com/bangmujer)).
   v1.0.8 layout 6 (`-sstdmiclayout=6`); the 840 G6 mics are 2 PDM DMICs on
   the Intel SST DSP, not an analog mic on the ALC215. Verified working
   2026-12-27 on macOS 26.4 (Voice Memos recording, mean −17.9 dB).
+- ✅ **Internal camera** — via HPQuantaUVCFix v1.0.2 (included in this EFI),
+  a Lilu plugin adapted from
+  [AzureWaveUVCFix](https://github.com/Qonfused/AzureWaveUVCFix). The Quanta
+  0408:5343 is a UVC 1.5 camera: it answers the probe control with a 48-byte
+  block while macOS asks for 34, so the stream never starts (black preview).
+  The kext reads the full 48 bytes and returns the 34-byte prefix macOS
+  expects. Verified working 2026-12-27 on macOS 26.4 (Photo Booth).
+  Disable with boot-arg `-hpquantauvcoff` if needed.
 - Keyboard, trackpad (VoodooI2C / VoodooPS2 / VoodooRMI)
 - Battery status (VirtualSMC + SMCBatteryManager)
 
 ### Not working (yet)
-- ❌ **Internal camera** — HP HD Camera is detected (internal USB, port 9)
-  but the preview is black in Photo Booth / FaceTime on macOS 26.4.
-  The same camera works in Windows and the privacy shutter is open.
-  Likely a UVC format / IR-stream issue on newer macOS; under investigation.
+- AirDrop only works with the iPhone USB-tethered (Intel Wi-Fi /
+  AirportItlwm AWDL limitation).
 
 ### Notes
 - USB map (UTBMap) currently covers HS ports only — USB 3 runs at USB 2
@@ -87,8 +93,8 @@ Masuk BIOS dengan `F10` saat booting, atur kurang lebih:
 
 ### 4. Setelah masuk macOS
 - Cek Sound → Input/Output, Wi-Fi, Bluetooth, baterai.
-- Kamera internal: lihat bagian **Status** di atas — belum jalan.
-  Mic internal sudah jalan (IntelSSTDMIC layout 6).
+- Kamera internal sudah jalan (HPQuantaUVCFix), mic internal juga
+  (IntelSSTDMIC layout 6). Tes di Photo Booth + Voice Memos.
 - Reset NVRAM dari menu OpenCore (`Reset NVRAM`) kalau habis ganti
   config/boot-args ada yang terasa aneh.
 
