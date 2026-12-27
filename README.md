@@ -58,13 +58,13 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 
 ## Credits
 
-- Acidanthera — OpenCore, Lilu, VirtualSMC, AppleALC, WhateverGreen
-- qqaoshi888 — IntelSSTDMIC
-- Qonfused — AzureWaveUVCFix pattern
-- OpenIntelWireless / zxystd — Intel Wi-Fi/Bluetooth
-- laobamac — SimpleHDA
-- retropineaple — ForbiddenItlwm / BTLEAdvFixup
-- MJR — HPQuantaUVCFix, BTLEAdvFixup 26.4 patterns, MJR-Dev picker
+- [Acidanthera](https://github.com/acidanthera) — OpenCore, Lilu, VirtualSMC, AppleALC, WhateverGreen
+- [qqaoshi888](https://github.com/qqaoshi888/IntelSSTDMIC) — IntelSSTDMIC
+- [Qonfused](https://github.com/Qonfused/AzureWaveUVCFix) — AzureWaveUVCFix pattern
+- [OpenIntelWireless](https://github.com/OpenIntelWireless) / [zxystd](https://github.com/zxystd) — Intel Wi-Fi/Bluetooth
+- [laobamac](https://github.com/laobamac/SimpleHDA) — SimpleHDA
+- [retropineaple](https://github.com/retropineaple) — ForbiddenItlwm / BTLEAdvFixup
+- [MJR](https://github.com/bangmujer) — HPQuantaUVCFix, BTLEAdvFixup 26.4 patterns, MJR-Dev picker
 
 ## Disclaimer
 
