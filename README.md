@@ -35,7 +35,7 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 | Feature | Status | Notes |
 |---|---|---|
 | Boot macOS 26.4 | ✅ | 1920×1080 |
-| Wi-Fi | ⚠️ | ForbiddenItlwm 0.8, AirDrop works, Wi-Fi can drop |
+| Wi-Fi | ✅ | ForbiddenItlwm 0.8, stable after tuning, experimental driver |
 | Bluetooth | ✅ | IntelBluetoothFirmware + BlueToolFixup |
 | AirDrop native | ✅ | ForbiddenItlwm + BTLEAdvFixup 26.4 patterns by MJR, no USB tether |
 | Speakers | ✅ | AppleALC `alcid=18` + SimpleHDA, no OCLP root patch |
@@ -44,9 +44,14 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 | Apple Music DRM | ⚠️ | `unfairgva=4`, FairPlay software fallback, iGPU encode may suffer |
 | Keyboard / trackpad | ✅ | VoodooI2C / PS2 / RMI |
 | Battery | ✅ | VirtualSMC + SMCBatteryManager |
-| USB 3 speeds | ❌ | HS ports only, SS mapping pending |
-| Touchscreen | ⚠️ | Works after boot, stops after trackpad use |
-| OpenCore picker | ✅ | MJR-Dev blue, Shell + Reset NVRAM, 3s timeout |
+| USB 3 speeds | ⚠️ | SS01/SS02 mapped (ports 13/14), flashdisk test pending |
+| Touchscreen | ✅ | ELAN 04f3:2424, works after trackpad use (PS2Trackpad plugin off) |
+| OpenCore picker | ✅ | MJR-Dev circuit theme full screen, Shell + Reset NVRAM, 3s timeout |
+| Handoff / Universal Clipboard | ✅ | Wireless, no USB tether |
+| Brightness keys | ✅ | Working from the start |
+| NVMe TRIM + PM | ✅ | ThirdPartyTrim + NVMeFix |
+| Trackpad gestures | ✅ | Mission Control / App Expose / Launchpad / Desktop |
+| Battery charging limit | ⚠️ | Via HP BIOS Battery Health Manager (80%), no macOS option on Intel |
 
 ## Tutorial / Cara pakai
 
