@@ -46,8 +46,10 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 | Battery | ✅ | VirtualSMC + SMCBatteryManager |
 | USB 3 speeds | ⚠️ | SS01/SS02 mapped (ports 13/14), flashdisk test pending |
 | Touchscreen | ✅ | ELAN 04f3:2424, works after trackpad use (PS2Trackpad plugin off) |
-| OpenCore picker | ✅ | MJR-Dev circuit theme full screen, Shell + Reset NVRAM, 3s timeout |
+| OpenCore picker | ✅ | MJR-Dev circuit theme full screen, blue icons, Shell + Reset NVRAM, 5s timeout, hidden EFI Backup entry (space) |
 | Handoff / Universal Clipboard | ✅ | Wireless, no USB tether |
+| Instant Hotspot | ✅ | iPhone Personal Hotspot join, `-btleadvlocalkeys -btleadvirklist`, 26.4 IRK patterns by MJR |
+| Continuity Camera | ✅ | Wireless iPhone camera, no USB tether |
 | Brightness keys | ✅ | Working from the start |
 | NVMe TRIM + PM | ✅ | ThirdPartyTrim + NVMeFix |
 | Trackpad gestures | ✅ | Mission Control / App Expose / Launchpad / Desktop |
