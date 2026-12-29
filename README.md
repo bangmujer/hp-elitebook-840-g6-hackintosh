@@ -76,3 +76,7 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 ## Disclaimer
 
 For educational use on hardware you own. Keep a backup EFI on USB.
+
+## License
+
+MIT © 2026 [MJR](https://github.com/bangmujer). See [LICENSE](LICENSE).
