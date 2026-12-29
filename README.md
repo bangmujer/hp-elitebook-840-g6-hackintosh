@@ -79,4 +79,4 @@ For educational use on hardware you own. Keep a backup EFI on USB.
 
 ## License
 
-MIT © 2026 [MJR](https://github.com/bangmujer). See [LICENSE](LICENSE).
+MIT © 2026 [MJR](https://github.com/bangmujer). See [LICENSE](LICENSE). MIT applies to MJR's own config/scripts/docs; bundled third-party kexts/drivers remain under their respective licenses.
