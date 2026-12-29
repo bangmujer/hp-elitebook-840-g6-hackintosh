@@ -35,7 +35,7 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 | Feature | Status | Notes |
 |---|---|---|
 | Boot macOS 26.4 | ✅ | 1920×1080 |
-| Wi-Fi | ✅ | ForbiddenItlwm 0.8, stable after tuning, experimental driver |
+| Wi-Fi | ⚠️ | ForbiddenItlwm 0.8 experimental driver; works, but periodic ~30s drops on crowded 2.4 GHz mesh (roaming/scan) still being debugged |
 | Bluetooth | ✅ | IntelBluetoothFirmware + BlueToolFixup |
 | AirDrop native | ✅ | ForbiddenItlwm + BTLEAdvFixup 26.4 patterns by MJR, no USB tether |
 | Speakers | ✅ | AppleALC `alcid=18` + SimpleHDA, no OCLP root patch |
@@ -48,7 +48,7 @@ Daily-driver OpenCore EFI maintained by **MJR**. Mic and camera were broken for 
 | Touchscreen | ✅ | ELAN 04f3:2424, works after trackpad use (PS2Trackpad plugin off) |
 | OpenCore picker | ✅ | MJR-Dev circuit theme full screen, blue icons, Shell + Reset NVRAM, 5s timeout, hidden EFI Backup entry (space) |
 | Handoff / Universal Clipboard | ✅ | Wireless, no USB tether |
-| Instant Hotspot | ✅ | iPhone Personal Hotspot join, `-btleadvlocalkeys -btleadvirklist`, 26.4 IRK patterns by MJR |
+| Instant Hotspot | ✅ | iPhone Personal Hotspot auto-join verified 2026-12-29, `-btleadvlocalkeys -btleadvirklist`, 26.4 IRK patterns by MJR |
 | Continuity Camera | ✅ | Wireless iPhone camera, no USB tether |
 | Brightness keys | ✅ | Working from the start |
 | NVMe TRIM + PM | ✅ | ThirdPartyTrim + NVMeFix |
